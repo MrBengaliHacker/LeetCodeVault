@@ -3,7 +3,7 @@
 <div align="center">
 
 ![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Problems](https://img.shields.io/badge/Problems%20Solved-87-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
+![Problems](https://img.shields.io/badge/Problems%20Solved-88-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Active%20Prep-2EA44F?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Pattern Index](https://img.shields.io/badge/Index-PATTERNS.md-8A2BE2?style=for-the-badge&logo=markdown&logoColor=white)
 
@@ -33,8 +33,8 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 | **00. Basics** | [`00-Programming-Basics`](./LeetCode/00-Programming-Basics) | Completed | 5 | 5 |
 | **01. Arrays** | [`01-Arrays`](./LeetCode/01-Arrays) | Completed | 30 | 30 |
 | **02. Strings** | [`02-Strings`](./LeetCode/02-Strings) | Completed | 30 | 30 |
-| **03. Linked Lists** | [`03-Linked-Lists`](./LeetCode/03-Linked-Lists) | In Progress | 22 | 23 |
-| **Total** | — | **Active** | **87** | **88+** |
+| **03. Linked Lists** | [`03-Linked-Lists`](./LeetCode/03-Linked-Lists) | Completed | 23 | 23 |
+| **Total** | — | **Active** | **88** | **88+** |
 
 ---
 
@@ -134,7 +134,7 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 
 ### 03 - Linked Lists
 
-📁 **Directory:** [`./LeetCode/03-Linked-Lists`](./LeetCode/03-Linked-Lists) — **22/23** 🚧 In Progress
+📁 **Directory:** [`./LeetCode/03-Linked-Lists`](./LeetCode/03-Linked-Lists) — **23/23** ✅ Complete
 
 | # | Problem | Difficulty | Primary Technique |
 |---|---|---|---|
@@ -160,6 +160,7 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 | 146 | [LRU Cache](./LeetCode/03-Linked-Lists/146-LRU-Cache.cpp) | Medium | Hash Map + Doubly Linked List + List Splicing |
 | 148 | [Sort List](./LeetCode/03-Linked-Lists/148-Sort-List.cpp) | Medium | Bottom-Up Merge Sort + In-Place Linked List Merging |
 | 25 | [Reverse Nodes in k-Group](./LeetCode/03-Linked-Lists/25-Reverse-Nodes-in-k-Group.cpp) | Hard | Dummy Node + In-Place Group Reversal / Recursion Group Reversal |
+| 23 | [Merge k Sorted Lists](./LeetCode/03-Linked-Lists/23-Merge-k-Sorted-Lists.cpp) | Hard | Divide and Conquer + Pairwise Sorted List Merging / Min-Heap |
 
 ---
 
