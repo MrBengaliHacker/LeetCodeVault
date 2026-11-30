@@ -33,8 +33,9 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 | **00. Basics** | [`00-Programming-Basics`](./LeetCode/00-Programming-Basics) | Completed | 5 | 5 |
 | **01. Arrays** | [`01-Arrays`](./LeetCode/01-Arrays) | Completed | 30 | 30 |
 | **02. Strings** | [`02-Strings`](./LeetCode/02-Strings) | Completed | 30 | 30 |
-| **03. Linked Lists** | [`03-Linked-Lists`](./LeetCode/03-Linked-Lists) | Completed | 23 | 23 |
-| **Total** | — | **Active** | **88** | **88+** |
+| **03. Binary Search** | [`03-Binary-Search`](./LeetCode/03-Binary-Search) | In Progress | 0 | 28 |
+| **04. Linked Lists** | [`04-Linked-Lists`](./LeetCode/04-Linked-Lists) | Completed | 23 | 23 |
+| **Total** | — | **Active** | **88** | **116** |
 
 ---
 
@@ -132,9 +133,17 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 
 ---
 
-### 03 - Linked Lists
+### 03 - Binary Search
 
-📁 **Directory:** [`./LeetCode/03-Linked-Lists`](./LeetCode/03-Linked-Lists) — **23/23** ✅ Complete
+📁 **Directory:** [`./LeetCode/03-Binary-Search`](./LeetCode/03-Binary-Search) — **0/28** 🚧 In Progress
+
+| # | Problem | Difficulty | Primary Technique |
+
+---
+
+### 04 - Linked Lists
+
+📁 **Directory:** [`./LeetCode/04-Linked-Lists`](./LeetCode/04-Linked-Lists) — **23/23** ✅ Complete
 
 | # | Problem | Difficulty | Primary Technique |
 |---|---|---|---|
@@ -221,25 +230,26 @@ public:
 
 ## Curriculum Roadmap
 ```
-Phase 1: Linear Data Structures (Current)
+Phase 1: Linear Data Structures & Searching (Current)
 ├── 00 - Programming Basics     [5/5]   ✅ Complete
 ├── 01 - Arrays                 [30/30] ✅ Complete
 ├── 02 - Strings                [30/30] ✅ Complete
-├── 03 - Linked Lists           [22/23]  🚧 In Progress
-├── 04 - Stacks & Monotonic Stacks
-└── 05 - Queues & Deques
+├── 03 - Binary Search          [0/28]  🚧 In Progress
+├── 04 - Linked Lists           [23/23] ✅ Complete
+├── 05 - Stacks & Monotonic Stacks
+└── 06 - Queues & Deques
 
 Phase 2: Trees & Graph Traversals
-├── 06 - Binary Trees & BSTs
-├── 07 - Binary Search Trees (Advanced)
-├── 08 - Heaps & Priority Queues
-└── 09 - Graph Theory (BFS, DFS, Topo Sort)
+├── 07 - Binary Trees & BSTs
+├── 08 - Binary Search Trees (Advanced)
+├── 09 - Heaps & Priority Queues
+└── 10 - Graph Theory (BFS, DFS, Topo Sort)
 
 Phase 3: Advanced Optimization & Algorithms
-├── 10 - Backtracking
-├── 11 - Greedy Strategies
-├── 12 - Dynamic Programming (1D, 2D, Knapsack, Intervals)
-└── 13 - Advanced Graphs (Dijkstra, Bellman-Ford, DSU)
+├── 11 - Backtracking
+├── 12 - Greedy Strategies
+├── 13 - Dynamic Programming (1D, 2D, Knapsack, Intervals)
+└── 14 - Advanced Graphs (Dijkstra, Bellman-Ford, DSU)
 ```
 
 ---
