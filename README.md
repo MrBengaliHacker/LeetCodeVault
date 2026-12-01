@@ -31,11 +31,11 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 | Category | Folder | Status | Solved | Target |
 |:---|:---|:---:|:---:|:---:|
 | **00. Basics** | [`00-Programming-Basics`](./LeetCode/00-Programming-Basics) | Completed | 5 | 5 |
-| **01. Arrays** | [`01-Arrays`](./LeetCode/01-Arrays) | Completed | 30 | 30 |
+| **01. Arrays** | [`01-Arrays`](./LeetCode/01-Arrays) | Completed | 29 | 29 |
 | **02. Strings** | [`02-Strings`](./LeetCode/02-Strings) | Completed | 30 | 30 |
-| **03. Binary Search** | [`03-Binary-Search`](./LeetCode/03-Binary-Search) | In Progress | 0 | 28 |
+| **03. Binary Search** | [`03-Binary-Search`](./LeetCode/03-Binary-Search) | In Progress | 1 | 28 |
 | **04. Linked Lists** | [`04-Linked-Lists`](./LeetCode/04-Linked-Lists) | Completed | 23 | 23 |
-| **Total** | — | **Active** | **88** | **116** |
+| **Total** | — | **Active** | **88** | **115** |
 
 ---
 
@@ -57,7 +57,7 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 
 ### 01 - Arrays
 
-📁 **Directory:** [`./LeetCode/01-Arrays`](./LeetCode/01-Arrays) • **30/30** ✅ Complete
+📁 **Directory:** [`./LeetCode/01-Arrays`](./LeetCode/01-Arrays) • **29/29** ✅ Complete
 
 | # | Problem | Difficulty | Primary Technique |
 |---|---------|-----------|-----------|
@@ -90,7 +90,6 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 | 56 | [Merge Intervals](./LeetCode/01-Arrays/56-Merge-Intervals.cpp) | Medium | Intervals + Sorting |
 | 560 | [Subarray Sum Equals K](./LeetCode/01-Arrays/560-Subarray-Sum-Equals-K.cpp) | Medium | Prefix Sum + Hash Map |
 | 41 | [First Missing Positive](./LeetCode/01-Arrays/41-First-Missing-Positive.cpp) | Hard | In-Place Index Mapping / Cyclic Placement |
-| 704 | [Binary Search](./LeetCode/01-Arrays/704-Binary-Search.cpp) | Easy | Binary Search |
 
 ---
 
@@ -135,9 +134,10 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 
 ### 03 - Binary Search
 
-📁 **Directory:** [`./LeetCode/03-Binary-Search`](./LeetCode/03-Binary-Search) — **0/28** 🚧 In Progress
+📁 **Directory:** [`./LeetCode/03-Binary-Search`](./LeetCode/03-Binary-Search) — **1/28** 🚧 In Progress
 
 | # | Problem | Difficulty | Primary Technique |
+| 704 | [Binary Search](./LeetCode/01-Arrays/704-Binary-Search.cpp) | Easy | Binary Search |
 
 ---
 

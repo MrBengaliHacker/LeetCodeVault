@@ -70,10 +70,10 @@ Use two indices to reduce unnecessary comparisons and process arrays or strings 
 | 541 | Reverse String II | Two Pointers — In-Place Reversal | [LeetCode](https://leetcode.com/problems/reverse-string-ii/) | [Solution](./LeetCode/02-Strings/541-Reverse-String-II.cpp) |
 | 392 | Is Subsequence | Two Pointers — Same Direction | [LeetCode](https://leetcode.com/problems/is-subsequence/) | [Solution](./LeetCode/02-Strings/392-Is-Subsequence.cpp) |
 | 443 | String Compression | Two Pointers + In-Place Array Manipulation | [LeetCode](https://leetcode.com/problems/string-compression/) | [Solution](./LeetCode/02-Strings/443-String-Compression.cpp) |
-| 21 | Merge Two Sorted Lists | Recursive Merging / Two Pointers + Dummy Node | [LeetCode](https://leetcode.com/problems/merge-two-sorted-lists/) | [Solution](./LeetCode/03-Linked-Lists/21-Merge-Two-Sorted-Lists.cpp) |
-| 203 | Remove Linked List Elements | Dummy Node + In-Place Removal | [LeetCode](https://leetcode.com/problems/remove-linked-list-elements/) | [Solution](./LeetCode/03-Linked-Lists/203-Remove-Linked-List-Elements.cpp) |
-| 82 | Remove Duplicates from Sorted List II | Dummy Node + Two Pointers | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | [Solution](./LeetCode/03-Linked-Lists/82-Remove-Duplicates-from-Sorted-List-II.cpp) |
-| 160 | Intersection of Two Linked Lists | Two Pointers — Path Length Equalization | [LeetCode](https://leetcode.com/problems/intersection-of-two-linked-lists/) | [Solution](./LeetCode/03-Linked-Lists/160-Intersection-of-Two-Linked-Lists.cpp) |
+| 21 | Merge Two Sorted Lists | Recursive Merging / Two Pointers + Dummy Node | [LeetCode](https://leetcode.com/problems/merge-two-sorted-lists/) | [Solution](./LeetCode/04-Linked-Lists/21-Merge-Two-Sorted-Lists.cpp) |
+| 203 | Remove Linked List Elements | Dummy Node + In-Place Removal | [LeetCode](https://leetcode.com/problems/remove-linked-list-elements/) | [Solution](./LeetCode/04-Linked-Lists/203-Remove-Linked-List-Elements.cpp) |
+| 82 | Remove Duplicates from Sorted List II | Dummy Node + Two Pointers | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | [Solution](./LeetCode/04-Linked-Lists/82-Remove-Duplicates-from-Sorted-List-II.cpp) |
+| 160 | Intersection of Two Linked Lists | Two Pointers — Path Length Equalization | [LeetCode](https://leetcode.com/problems/intersection-of-two-linked-lists/) | [Solution](./LeetCode/04-Linked-Lists/160-Intersection-of-Two-Linked-Lists.cpp) |
 
 ### Fast & Slow Pointers
 
@@ -81,12 +81,12 @@ Use two pointers moving at different speeds to find middle nodes, detect cycles,
 
 | # | Problem | Technique | LeetCode | Solution |
 |---|---|---|---|---|
-| 876 | Middle of the Linked List | Fast & Slow Pointers | [LeetCode](https://leetcode.com/problems/middle-of-the-linked-list/) | [Solution](./LeetCode/03-Linked-Lists/876-Middle-of-the-Linked-List.cpp) |
-| 141 | Linked List Cycle | Fast & Slow Pointers | [LeetCode](https://leetcode.com/problems/linked-list-cycle/) | [Solution](./LeetCode/03-Linked-Lists/141-Linked-List-Cycle.cpp) |
-| 142 | Linked List Cycle II | Fast & Slow Pointers | [LeetCode](https://leetcode.com/problems/linked-list-cycle-ii/) | [Solution](./LeetCode/03-Linked-Lists/142-Linked-List-Cycle-II.cpp) |
-| 19 | Remove Nth Node From End of List | Two Pointers — Fast & Slow (Fixed Gap) | [LeetCode](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | [Solution](./LeetCode/03-Linked-Lists/19-Remove-Nth-Node-From-End-of-List.cpp) |
-| 234 | Palindrome Linked List | Fast & Slow Pointers + In-Place Reversal | [LeetCode](https://leetcode.com/problems/palindrome-linked-list/) | [Solution](./LeetCode/03-Linked-Lists/234-Palindrome-Linked-List.cpp) |
-| 143 | Reorder List | Fast & Slow Pointers + In-Place Reversal + List Merging | [LeetCode](https://leetcode.com/problems/reorder-list/) | [Solution](./LeetCode/03-Linked-Lists/143-Reorder-List.cpp) |
+| 876 | Middle of the Linked List | Fast & Slow Pointers | [LeetCode](https://leetcode.com/problems/middle-of-the-linked-list/) | [Solution](./LeetCode/04-Linked-Lists/876-Middle-of-the-Linked-List.cpp) |
+| 141 | Linked List Cycle | Fast & Slow Pointers | [LeetCode](https://leetcode.com/problems/linked-list-cycle/) | [Solution](./LeetCode/04-Linked-Lists/141-Linked-List-Cycle.cpp) |
+| 142 | Linked List Cycle II | Fast & Slow Pointers | [LeetCode](https://leetcode.com/problems/linked-list-cycle-ii/) | [Solution](./LeetCode/04-Linked-Lists/142-Linked-List-Cycle-II.cpp) |
+| 19 | Remove Nth Node From End of List | Two Pointers — Fast & Slow (Fixed Gap) | [LeetCode](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | [Solution](./LeetCode/04-Linked-Lists/19-Remove-Nth-Node-From-End-of-List.cpp) |
+| 234 | Palindrome Linked List | Fast & Slow Pointers + In-Place Reversal | [LeetCode](https://leetcode.com/problems/palindrome-linked-list/) | [Solution](./LeetCode/04-Linked-Lists/234-Palindrome-Linked-List.cpp) |
+| 143 | Reorder List | Fast & Slow Pointers + In-Place Reversal + List Merging | [LeetCode](https://leetcode.com/problems/reorder-list/) | [Solution](./LeetCode/04-Linked-Lists/143-Reorder-List.cpp) |
 
 ### Sublist Partitioning & Reconnection
 
@@ -94,7 +94,7 @@ Deconstruct a single linked list into multiple independent sub-chains based on a
 
 | # | Problem | Technique | LeetCode | Solution |
 |---|---|---|---|---|
-| 328 | Odd Even Linked List | Two Pointers — Odd & Even (In-Place Reordering) | [LeetCode](https://leetcode.com/problems/odd-even-linked-list/) | [Solution](./LeetCode/03-Linked-Lists/328-Odd-Even-Linked-List.cpp) |
+| 328 | Odd Even Linked List | Two Pointers — Odd & Even (In-Place Reordering) | [LeetCode](https://leetcode.com/problems/odd-even-linked-list/) | [Solution](./LeetCode/04-Linked-Lists/328-Odd-Even-Linked-List.cpp) |
 
 ### Dutch National Flag
 
@@ -136,7 +136,7 @@ Use hash-based data structures or frequency arrays for fast lookup, anagram dete
 |---|---|---|---|---|
 | 1 | Two Sum | Hash Map | [LeetCode](https://leetcode.com/problems/two-sum/) | [Solution](./LeetCode/01-Arrays/1-Two-Sum.cpp) |
 | 217 | Contains Duplicate | Hash Set | [LeetCode](https://leetcode.com/problems/contains-duplicate/) | [Solution](./LeetCode/01-Arrays/217-Contains-Duplicate.cpp) |
-| 138 | Copy List with Random Pointer *(Hash Map)* | Hash Map + Original-to-Copy Node Mapping | [LeetCode](https://leetcode.com/problems/copy-list-with-random-pointer/) | [Solution](./LeetCode/03-Linked-Lists/138-Copy-List-with-Random-Pointer.cpp) |
+| 138 | Copy List with Random Pointer *(Hash Map)* | Hash Map + Original-to-Copy Node Mapping | [LeetCode](https://leetcode.com/problems/copy-list-with-random-pointer/) | [Solution](./LeetCode/04-Linked-Lists/138-Copy-List-with-Random-Pointer.cpp) |
 
 ### Frequency Counting
 
@@ -211,7 +211,7 @@ Use the sorted order of the input to repeatedly eliminate half of the search spa
 
 | # | Problem | Technique | LeetCode | Solution |
 |---|---|---|---|---|
-| 704 | Binary Search | Binary Search — Iterative | [LeetCode](https://leetcode.com/problems/binary-search/) | [Solution](./LeetCode/01-Arrays/704-Binary-Search.cpp) |
+| 704 | Binary Search | Binary Search — Iterative | [LeetCode](https://leetcode.com/problems/binary-search/) | [Solution](./LeetCode/03-Binary-Search/704-Binary-Search.cpp) |
 
 ---
 
@@ -247,9 +247,9 @@ Reverse linked-list connections using iterative or recursive pointer manipulatio
 
 | # | Problem | Technique | LeetCode | Solution |
 |---|---|---|---|---|
-| 206 | Reverse Linked List | Iterative + Recursive Reversal | [LeetCode](https://leetcode.com/problems/reverse-linked-list/) | [Solution](./LeetCode/03-Linked-Lists/206-Reverse-Linked-List.cpp) |
-| 92 | Reverse Linked List II | Iterative Sublist Reversal — Head Insertion | [LeetCode](https://leetcode.com/problems/reverse-linked-list-ii/) | [Solution](./LeetCode/03-Linked-Lists/92-Reverse-Linked-List-II.cpp) |
-| 25 | Reverse Nodes in k-Group | Dummy Node + In-Place Group Reversal / Recursive Group Reversal | [LeetCode](https://leetcode.com/problems/reverse-nodes-in-k-group/) | [Solution](./LeetCode/03-Linked-Lists/25-Reverse-Nodes-in-k-Group.cpp) |
+| 206 | Reverse Linked List | Iterative + Recursive Reversal | [LeetCode](https://leetcode.com/problems/reverse-linked-list/) | [Solution](./LeetCode/04-Linked-Lists/206-Reverse-Linked-List.cpp) |
+| 92 | Reverse Linked List II | Iterative Sublist Reversal — Head Insertion | [LeetCode](https://leetcode.com/problems/reverse-linked-list-ii/) | [Solution](./LeetCode/04-Linked-Lists/92-Reverse-Linked-List-II.cpp) |
+| 25 | Reverse Nodes in k-Group | Dummy Node + In-Place Group Reversal / Recursive Group Reversal | [LeetCode](https://leetcode.com/problems/reverse-nodes-in-k-group/) | [Solution](./LeetCode/04-Linked-Lists/25-Reverse-Nodes-in-k-Group.cpp) |
 
 ---
 
@@ -302,14 +302,14 @@ Structural pointer manipulation, circular linking, node swapping, and multi-list
 
 | # | Problem | Technique | LeetCode | Solution |
 |---|---|---|---|---|
-| 61 | Rotate List | Circular Linked List + Pointer Manipulation | [LeetCode](https://leetcode.com/problems/rotate-list/) | [Solution](./LeetCode/03-Linked-Lists/61-Rotate-List.cpp) |
-| 24 | Swap Nodes in Pairs | Three Pointers — Pairwise Swapping + Pointer Reconnection | [LeetCode](https://leetcode.com/problems/swap-nodes-in-pairs/) | [Solution](./LeetCode/03-Linked-Lists/24-Swap-Nodes-in-Pairs.cpp) |
-| 2 | Add Two Numbers | Dummy Node + Two-List Traversal + Carry Propagation | [LeetCode](https://leetcode.com/problems/add-two-numbers/) | [Solution](./LeetCode/03-Linked-Lists/2-Add-Two-Numbers.cpp) |
-| 445 | Add Two Numbers II | Linked List Reversal + Dummy Node / Two Stacks | [LeetCode](https://leetcode.com/problems/add-two-numbers-ii/) | [Solution](./LeetCode/03-Linked-Lists/445-Add-Two-Numbers-II.cpp) |
-| 138 | Copy List with Random Pointer *(Interleaving)* | Node Interleaving + Pointer Rewiring | [LeetCode](https://leetcode.com/problems/copy-list-with-random-pointer/) | [Solution](./LeetCode/03-Linked-Lists/138-Copy-List-with-Random-Pointer.cpp) |
-| 430 | Flatten a Multilevel Doubly Linked List | Doubly Linked List Splicing + Pointer Rewiring / Recursive DFS | [LeetCode](https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/) | [Solution](./LeetCode/03-Linked-Lists/430-Flatten-a-Multilevel-Doubly-Linked-List.cpp) |
-| 148 | Sort List | Bottom-Up Merge Sort + In-Place Linked List Merging | [LeetCode](https://leetcode.com/problems/sort-list/) | [Solution](./LeetCode/03-Linked-Lists/148-Sort-List.cpp) |
-| 23 | Merge k Sorted Lists | Divide and Conquer + Pairwise Sorted List Merging / Min-Heap | [LeetCode](https://leetcode.com/problems/merge-k-sorted-lists/) | [Solution](./LeetCode/03-Linked-Lists/23-Merge-k-Sorted-Lists.cpp) |
+| 61 | Rotate List | Circular Linked List + Pointer Manipulation | [LeetCode](https://leetcode.com/problems/rotate-list/) | [Solution](./LeetCode/04-Linked-Lists/61-Rotate-List.cpp) |
+| 24 | Swap Nodes in Pairs | Three Pointers — Pairwise Swapping + Pointer Reconnection | [LeetCode](https://leetcode.com/problems/swap-nodes-in-pairs/) | [Solution](./LeetCode/04-Linked-Lists/24-Swap-Nodes-in-Pairs.cpp) |
+| 2 | Add Two Numbers | Dummy Node + Two-List Traversal + Carry Propagation | [LeetCode](https://leetcode.com/problems/add-two-numbers/) | [Solution](./LeetCode/04-Linked-Lists/2-Add-Two-Numbers.cpp) |
+| 445 | Add Two Numbers II | Linked List Reversal + Dummy Node / Two Stacks | [LeetCode](https://leetcode.com/problems/add-two-numbers-ii/) | [Solution](./LeetCode/04-Linked-Lists/445-Add-Two-Numbers-II.cpp) |
+| 138 | Copy List with Random Pointer *(Interleaving)* | Node Interleaving + Pointer Rewiring | [LeetCode](https://leetcode.com/problems/copy-list-with-random-pointer/) | [Solution](./LeetCode/04-Linked-Lists/138-Copy-List-with-Random-Pointer.cpp) |
+| 430 | Flatten a Multilevel Doubly Linked List | Doubly Linked List Splicing + Pointer Rewiring / Recursive DFS | [LeetCode](https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/) | [Solution](./LeetCode/04-Linked-Lists/430-Flatten-a-Multilevel-Doubly-Linked-List.cpp) |
+| 148 | Sort List | Bottom-Up Merge Sort + In-Place Linked List Merging | [LeetCode](https://leetcode.com/problems/sort-list/) | [Solution](./LeetCode/04-Linked-Lists/148-Sort-List.cpp) |
+| 23 | Merge k Sorted Lists | Divide and Conquer + Pairwise Sorted List Merging / Min-Heap | [LeetCode](https://leetcode.com/problems/merge-k-sorted-lists/) | [Solution](./LeetCode/04-Linked-Lists/23-Merge-k-Sorted-Lists.cpp) |
 
 ---
 
@@ -319,6 +319,6 @@ Custom data structures that combine multiple data structures to achieve efficien
 
 | # | Problem | Technique | LeetCode | Solution |
 |---|---|---|---|---|
-| 146 | LRU Cache | Hash Map + Doubly Linked List + List Splicing | [LeetCode](https://leetcode.com/problems/lru-cache/) | [Solution](./LeetCode/03-Linked-Lists/146-LRU-Cache.cpp) |
+| 146 | LRU Cache | Hash Map + Doubly Linked List + List Splicing | [LeetCode](https://leetcode.com/problems/lru-cache/) | [Solution](./LeetCode/04-Linked-Lists/146-LRU-Cache.cpp) |
 
 ---
