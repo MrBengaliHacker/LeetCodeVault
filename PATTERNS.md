@@ -212,6 +212,7 @@ Use the sorted order of the input to repeatedly eliminate half of the search spa
 | # | Problem | Technique | LeetCode | Solution |
 |---|---|---|---|---|
 | 704 | Binary Search | Binary Search — Iterative | [LeetCode](https://leetcode.com/problems/binary-search/) | [Solution](./LeetCode/03-Binary-Search/704-Binary-Search.cpp) |
+| 35 | Search Insert Position | Binary Search — Lower Bound | [LeetCode](https://leetcode.com/problems/search-insert-position/) | [Solution](./LeetCode/03-Binary-Search/35-Search-Insert-Position.cpp) |
 
 ---
 
