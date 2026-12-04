@@ -214,6 +214,7 @@ Use the sorted order of the input to repeatedly eliminate half of the search spa
 | 704 | Binary Search | Binary Search — Iterative | [LeetCode](https://leetcode.com/problems/binary-search/) | [Solution](./LeetCode/03-Binary-Search/704-Binary-Search.cpp) |
 | 35 | Search Insert Position | Binary Search — Lower Bound | [LeetCode](https://leetcode.com/problems/search-insert-position/) | [Solution](./LeetCode/03-Binary-Search/35-Search-Insert-Position.cpp) |
 | 278 | First Bad Version | Binary Search — Boundary Convergence | [LeetCode](https://leetcode.com/problems/first-bad-version/) | [Solution](./LeetCode/03-Binary-Search/278-First-Bad-Version.cpp) |
+| 69 | Sqrt(x) | Binary Search — Answer Space (Upper Bound) | [LeetCode](https://leetcode.com/problems/sqrtx/) | [Solution](./LeetCode/03-Binary-Search/69-Sqrt-x.cpp) |
 
 ---
 
