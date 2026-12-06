@@ -216,6 +216,7 @@ Use the sorted order of the input to repeatedly eliminate half of the search spa
 | 278 | First Bad Version | Binary Search — Boundary Convergence | [LeetCode](https://leetcode.com/problems/first-bad-version/) | [Solution](./LeetCode/03-Binary-Search/278-First-Bad-Version.cpp) |
 | 69 | Sqrt(x) | Binary Search — Answer Space (Upper Bound) | [LeetCode](https://leetcode.com/problems/sqrtx/) | [Solution](./LeetCode/03-Binary-Search/69-Sqrt-x.cpp) |
 | 367 | Valid Perfect Square | Binary Search — Exact Match in Answer Space | [LeetCode](https://leetcode.com/problems/valid-perfect-square/) | [Solution](./LeetCode/03-Binary-Search/367-Valid-Perfect-Square.cpp) |
+| 374 | Guess Number Higher or Lower | Binary Search — API-Based Search | [LeetCode](https://leetcode.com/problems/guess-number-higher-or-lower/) | [Solution](./LeetCode/03-Binary-Search/374-Guess-Number-Higher-or-Lower.cpp) |
 
 ---
 

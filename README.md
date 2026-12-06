@@ -3,7 +3,7 @@
 <div align="center">
 
 ![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Problems](https://img.shields.io/badge/Problems%20Solved-92-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
+![Problems](https://img.shields.io/badge/Problems%20Solved-93-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Active%20Prep-2EA44F?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Pattern Index](https://img.shields.io/badge/Index-PATTERNS.md-8A2BE2?style=for-the-badge&logo=markdown&logoColor=white)
 
@@ -33,9 +33,9 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 | **00. Basics** | [`00-Programming-Basics`](./LeetCode/00-Programming-Basics) | Completed | 5 | 5 |
 | **01. Arrays** | [`01-Arrays`](./LeetCode/01-Arrays) | Completed | 29 | 29 |
 | **02. Strings** | [`02-Strings`](./LeetCode/02-Strings) | Completed | 30 | 30 |
-| **03. Binary Search** | [`03-Binary-Search`](./LeetCode/03-Binary-Search) | In Progress | 5 | 28 |
+| **03. Binary Search** | [`03-Binary-Search`](./LeetCode/03-Binary-Search) | In Progress | 6 | 28 |
 | **04. Linked Lists** | [`04-Linked-Lists`](./LeetCode/04-Linked-Lists) | Completed | 23 | 23 |
-| **Total** | — | **Active** | **92** | **115** |
+| **Total** | — | **Active** | **93** | **115** |
 
 ---
 
@@ -134,7 +134,7 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 
 ### 03 - Binary Search
 
-📁 **Directory:** [`./LeetCode/03-Binary-Search`](./LeetCode/03-Binary-Search) — **5/28** 🚧 In Progress
+📁 **Directory:** [`./LeetCode/03-Binary-Search`](./LeetCode/03-Binary-Search) — **6/28** 🚧 In Progress
 
 | # | Problem | Difficulty | Primary Technique |
 | 704 | [Binary Search](./LeetCode/01-Arrays/704-Binary-Search.cpp) | Easy | Binary Search |
@@ -142,6 +142,7 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 | 278 | [First Bad Version](./LeetCode/03-Binary-Search/278-First-Bad-Version.cpp) | Easy | Binary Search — Boundary Convergence |
 | 69 | [Sqrt(x)](./LeetCode/03-Binary-Search/69-Sqrt-x.cpp) | Easy | Binary Search on Answer Space |
 | 367 | [Valid Perfect Square](./LeetCode/03-Binary-Search/367-Valid-Perfect-Square.cpp) | Easy | Binary Search — Answer Space |
+| 374 | [Guess Number Higher or Lower](./LeetCode/03-Binary-Search/374-Guess-Number-Higher-or-Lower.cpp) | Easy | Binary Search — API-Based Search |
 
 ---
 
@@ -236,9 +237,9 @@ public:
 ```
 Phase 1: Linear Data Structures & Searching (Current)
 ├── 00 - Programming Basics     [5/5]   ✅ Complete
-├── 01 - Arrays                 [30/30] ✅ Complete
+├── 01 - Arrays                 [29/29] ✅ Complete
 ├── 02 - Strings                [30/30] ✅ Complete
-├── 03 - Binary Search          [0/28]  🚧 In Progress
+├── 03 - Binary Search          [6/28]  🚧 In Progress
 ├── 04 - Linked Lists           [23/23] ✅ Complete
 ├── 05 - Stacks & Monotonic Stacks
 └── 06 - Queues & Deques
