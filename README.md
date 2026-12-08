@@ -46,7 +46,7 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 📁 **Directory:** [`./LeetCode/00-Programming-Basics`](./LeetCode/00-Programming-Basics) • **5/5** ✅ Complete
 
 | # | Problem | Difficulty | Primary Technique |
-|---|---------|-----------|-----------|
+|---|---|---|---|
 | 2235 | [Add Two Integers](./LeetCode/00-Programming-Basics/2235-Add-Two-Integers.cpp) | Easy | Basic Arithmetic |
 | 412 | [Fizz Buzz](./LeetCode/00-Programming-Basics/412-Fizz-Buzz.cpp) | Easy | Conditionals |
 | 1342 | [Number of Steps to Reduce a Number to Zero](./LeetCode/00-Programming-Basics/1342-Number-of-Steps-to-Reduce-a-Number-to-Zero.cpp) | Easy | Loops / Bit Manipulation |
@@ -60,7 +60,7 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 📁 **Directory:** [`./LeetCode/01-Arrays`](./LeetCode/01-Arrays) • **29/29** ✅ Complete
 
 | # | Problem | Difficulty | Primary Technique |
-|---|---------|-----------|-----------|
+|---|---|---|---|
 | 1480 | [Running Sum of 1d Array](./LeetCode/01-Arrays/1480-Running-Sum-of-1d-Array.cpp) | Easy | Running Sum |
 | 1929 | [Concatenation of Array](./LeetCode/01-Arrays/1929-Concatenation-of-Array.cpp) | Easy | Array Construction |
 | 1470 | [Shuffle the Array](./LeetCode/01-Arrays/1470-Shuffle-the-Array.cpp) | Easy | Index Mapping |
@@ -137,6 +137,7 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 📁 **Directory:** [`./LeetCode/03-Binary-Search`](./LeetCode/03-Binary-Search) — **8/28** 🚧 In Progress
 
 | # | Problem | Difficulty | Primary Technique |
+|---|---|---|---|
 | 704 | [Binary Search](./LeetCode/01-Arrays/704-Binary-Search.cpp) | Easy | Binary Search |
 | 35 | [Search Insert Position](./LeetCode/03-Binary-Search/35-Search-Insert-Position.cpp) | Easy | Binary Search — Lower Bound |
 | 278 | [First Bad Version](./LeetCode/03-Binary-Search/278-First-Bad-Version.cpp) | Easy | Binary Search — Boundary Convergence |
