@@ -3,7 +3,7 @@
 <div align="center">
 
 ![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Problems](https://img.shields.io/badge/Problems%20Solved-96-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
+![Problems](https://img.shields.io/badge/Problems%20Solved-97-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Active%20Prep-2EA44F?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Pattern Index](https://img.shields.io/badge/Index-PATTERNS.md-8A2BE2?style=for-the-badge&logo=markdown&logoColor=white)
 
@@ -33,7 +33,7 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 | **00. Basics** | [`00-Programming-Basics`](./LeetCode/00-Programming-Basics) | Completed | 5 | 5 |
 | **01. Arrays** | [`01-Arrays`](./LeetCode/01-Arrays) | Completed | 29 | 29 |
 | **02. Strings** | [`02-Strings`](./LeetCode/02-Strings) | Completed | 30 | 30 |
-| **03. Binary Search** | [`03-Binary-Search`](./LeetCode/03-Binary-Search) | In Progress | 9 | 28 |
+| **03. Binary Search** | [`03-Binary-Search`](./LeetCode/03-Binary-Search) | In Progress | 10 | 28 |
 | **04. Linked Lists** | [`04-Linked-Lists`](./LeetCode/04-Linked-Lists) | Completed | 23 | 23 |
 | **Total** | — | **Active** | **96** | **115** |
 
@@ -134,7 +134,7 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 
 ### 03 - Binary Search
 
-📁 **Directory:** [`./LeetCode/03-Binary-Search`](./LeetCode/03-Binary-Search) — **9/28** 🚧 In Progress
+📁 **Directory:** [`./LeetCode/03-Binary-Search`](./LeetCode/03-Binary-Search) — **10/28** 🚧 In Progress
 
 | # | Problem | Difficulty | Primary Technique |
 |---|---|---|---|
@@ -147,6 +147,7 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 | 744 | [Find Smallest Letter Greater Than Target](./LeetCode/03-Binary-Search/744-Find-Smallest-Letter-Greater-Than-Target.cpp) | Easy | Binary Search — Upper Bound |
 | 34 | [Find First and Last Position of Element in Sorted Array](./LeetCode/03-Binary-Search/34-Find-First-and-Last-Position-of-Element-in-Sorted-Array.cpp) | Medium | Binary Search — Lower & Upper Bound |
 | 1539 | [Kth Missing Positive Number](./LeetCode/03-Binary-Search/1539-Kth-Missing-Positive-Number.cpp) | Easy | Binary Search — Lower Bound |
+| 658 | [Find K Closest Elements](./LeetCode/03-Binary-Search/658-Find-K-Closest-Elements.cpp) | Medium | Binary Search — Window Boundary |
 
 ---
 
@@ -243,7 +244,7 @@ Phase 1: Linear Data Structures & Searching (Current)
 ├── 00 - Programming Basics     [5/5]   ✅ Complete
 ├── 01 - Arrays                 [29/29] ✅ Complete
 ├── 02 - Strings                [30/30] ✅ Complete
-├── 03 - Binary Search          [9/28]  🚧 In Progress
+├── 03 - Binary Search          [10/28]  🚧 In Progress
 ├── 04 - Linked Lists           [23/23] ✅ Complete
 ├── 05 - Stacks & Monotonic Stacks
 └── 06 - Queues & Deques
