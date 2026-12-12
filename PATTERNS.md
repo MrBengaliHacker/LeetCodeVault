@@ -222,6 +222,7 @@ Use the sorted order of the input to repeatedly eliminate half of the search spa
 | 1539 | Kth Missing Positive Number | Binary Search — Lower Bound | [LeetCode](https://leetcode.com/problems/kth-missing-positive-number/) | [Solution](./LeetCode/03-Binary-Search/1539-Kth-Missing-Positive-Number.cpp) |
 | 658 | Find K Closest Elements | Binary Search — Window Boundary | [LeetCode](https://leetcode.com/problems/find-k-closest-elements/) | [Solution](./LeetCode/03-Binary-Search/658-Find-K-Closest-Elements.cpp) |
 | 153 | Find Minimum in Rotated Sorted Array | Binary Search — Rotated Sorted Array | [LeetCode](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | [Solution](./LeetCode/03-Binary-Search/153-Find-Minimum-in-Rotated-Sorted-Array.cpp) |
+| 154 | Find Minimum in Rotated Sorted Array II | Binary Search — Rotated Sorted Array (Duplicates) | [LeetCode](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/) | [Solution](./LeetCode/03-Binary-Search/154-Find-Minimum-in-Rotated-Sorted-Array-II.cpp) |
 
 ---
 
