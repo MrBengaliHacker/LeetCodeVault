@@ -224,6 +224,7 @@ Use the sorted order of the input to repeatedly eliminate half of the search spa
 | 153 | Find Minimum in Rotated Sorted Array | Binary Search — Rotated Sorted Array | [LeetCode](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | [Solution](./LeetCode/03-Binary-Search/153-Find-Minimum-in-Rotated-Sorted-Array.cpp) |
 | 154 | Find Minimum in Rotated Sorted Array II | Binary Search — Rotated Sorted Array (Duplicates) | [LeetCode](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/) | [Solution](./LeetCode/03-Binary-Search/154-Find-Minimum-in-Rotated-Sorted-Array-II.cpp) |
 | 33 | Search in Rotated Sorted Array | Binary Search — Rotated Sorted Array | [LeetCode](https://leetcode.com/problems/search-in-rotated-sorted-array/) | [Solution](./LeetCode/03-Binary-Search/33-Search-in-Rotated-Sorted-Array.cpp) |
+| 81 | Search in Rotated Sorted Array II | Binary Search — Rotated Sorted Array (Duplicates) | [LeetCode](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) | [Solution](./LeetCode/03-Binary-Search/81-Search-in-Rotated-Sorted-Array-II.cpp) |
 
 ---
 
