@@ -33,9 +33,9 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 | **00. Basics** | [`00-Programming-Basics`](./LeetCode/00-Programming-Basics) | Completed | 5 | 5 |
 | **01. Arrays** | [`01-Arrays`](./LeetCode/01-Arrays) | Completed | 29 | 29 |
 | **02. Strings** | [`02-Strings`](./LeetCode/02-Strings) | Completed | 30 | 30 |
-| **03. Binary Search** | [`03-Binary-Search`](./LeetCode/03-Binary-Search) | In Progress | 16 | 28 |
+| **03. Binary Search** | [`03-Binary-Search`](./LeetCode/03-Binary-Search) | In Progress | 17 | 28 |
 | **04. Linked Lists** | [`04-Linked-Lists`](./LeetCode/04-Linked-Lists) | Completed | 23 | 23 |
-| **Total** | — | **Active** | **103** | **115** |
+| **Total** | — | **Active** | **104** | **115** |
 
 ---
 
@@ -134,7 +134,7 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 
 ### 03 - Binary Search
 
-📁 **Directory:** [`./LeetCode/03-Binary-Search`](./LeetCode/03-Binary-Search) — **16/28** 🚧 In Progress
+📁 **Directory:** [`./LeetCode/03-Binary-Search`](./LeetCode/03-Binary-Search) — **17/28** 🚧 In Progress
 
 | # | Problem | Difficulty | Primary Technique |
 |---|---|---|---|
@@ -154,6 +154,7 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 | 81 | [Search in Rotated Sorted Array II](./LeetCode/03-Binary-Search/81-Search-in-Rotated-Sorted-Array-II.cpp) | Medium | Binary Search — Rotated Sorted Array (Duplicates) |
 | 540 | [Single Element in a Sorted Array](./LeetCode/03-Binary-Search/540-Single-Element-in-a-Sorted-Array.cpp) | Medium | Binary Search — Index Parity |
 | 852 | [Peak Index in a Mountain Array](./LeetCode/03-Binary-Search/852-Peak-Index-in-a-Mountain-Array.cpp) | Medium | Binary Search — Peak Finding |
+| 162 | [Find Peak Element](./LeetCode/03-Binary-Search/162-Find-Peak-Element.cpp) | Medium | Binary Search — Peak Finding |
 
 ---
 
@@ -250,7 +251,7 @@ Phase 1: Linear Data Structures & Searching (Current)
 ├── 00 - Programming Basics     [5/5]   ✅ Complete
 ├── 01 - Arrays                 [29/29] ✅ Complete
 ├── 02 - Strings                [30/30] ✅ Complete
-├── 03 - Binary Search          [16/28]  🚧 In Progress
+├── 03 - Binary Search          [17/28]  🚧 In Progress
 ├── 04 - Linked Lists           [23/23] ✅ Complete
 ├── 05 - Stacks & Monotonic Stacks
 └── 06 - Queues & Deques
