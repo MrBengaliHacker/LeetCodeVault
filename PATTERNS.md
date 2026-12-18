@@ -228,6 +228,7 @@ Use the sorted order of the input to repeatedly eliminate half of the search spa
 | 540 | Single Element in a Sorted Array | Binary Search — Index Parity | [LeetCode](https://leetcode.com/problems/single-element-in-a-sorted-array/) | [Solution](./LeetCode/03-Binary-Search/540-Single-Element-in-a-Sorted-Array.cpp) |
 | 852 | Peak Index in a Mountain Array | Binary Search — Peak Finding | [LeetCode](https://leetcode.com/problems/peak-index-in-a-mountain-array/) | [Solution](./LeetCode/03-Binary-Search/852-Peak-Index-in-a-Mountain-Array.cpp) |
 | 162 | Find Peak Element | Binary Search — Peak Finding | [LeetCode](https://leetcode.com/problems/find-peak-element/) | [Solution](./LeetCode/03-Binary-Search/162-Find-Peak-Element.cpp) |
+| 1095 | Find in Mountain Array | Binary Search — Peak Finding + Order-Agnostic BS | [LeetCode](https://leetcode.com/problems/find-in-mountain-array/) | [Solution](./LeetCode/03-Binary-Search/1095-Find-in-Mountain-Array.cpp) |
 
 ---
 
