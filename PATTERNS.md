@@ -231,6 +231,7 @@ Use the sorted order of the input to repeatedly eliminate half of the search spa
 | 1095 | Find in Mountain Array | Binary Search — Peak Finding + Order-Agnostic BS | [LeetCode](https://leetcode.com/problems/find-in-mountain-array/) | [Solution](./LeetCode/03-Binary-Search/1095-Find-in-Mountain-Array.cpp) |
 | 875 | Koko Eating Bananas | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/koko-eating-bananas/) | [Solution](./LeetCode/03-Binary-Search/875-Koko-Eating-Bananas.cpp) |
 | 1011 | Capacity To Ship Packages Within D Days | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | [Solution](./LeetCode/03-Binary-Search/1011-Capacity-To-Ship-Packages-Within-D-Days.cpp) |
+| 1482 | Minimum Number of Days to Make m Bouquets | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/) | [Solution](./LeetCode/03-Binary-Search/1482-Minimum-Number-of-Days-to-Make-m-Bouquets.cpp) |
 
 ---
 
