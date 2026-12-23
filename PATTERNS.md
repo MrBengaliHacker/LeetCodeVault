@@ -233,6 +233,7 @@ Use the sorted order of the input to repeatedly eliminate half of the search spa
 | 1011 | Capacity To Ship Packages Within D Days | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | [Solution](./LeetCode/03-Binary-Search/1011-Capacity-To-Ship-Packages-Within-D-Days.cpp) |
 | 1482 | Minimum Number of Days to Make m Bouquets | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/) | [Solution](./LeetCode/03-Binary-Search/1482-Minimum-Number-of-Days-to-Make-m-Bouquets.cpp) |
 | 1283 | Find the Smallest Divisor Given a Threshold | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/) | [Solution](./LeetCode/03-Binary-Search/1283-Find-the-Smallest-Divisor-Given-a-Threshold.cpp) |
+| 410 | Split Array Largest Sum | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/split-array-largest-sum/) | [Solution](./LeetCode/03-Binary-Search/410-Split-Array-Largest-Sum.cpp) |
 
 ---
 
