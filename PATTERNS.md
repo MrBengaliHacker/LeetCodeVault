@@ -234,6 +234,7 @@ Use the sorted order of the input to repeatedly eliminate half of the search spa
 | 1482 | Minimum Number of Days to Make m Bouquets | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/) | [Solution](./LeetCode/03-Binary-Search/1482-Minimum-Number-of-Days-to-Make-m-Bouquets.cpp) |
 | 1283 | Find the Smallest Divisor Given a Threshold | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/) | [Solution](./LeetCode/03-Binary-Search/1283-Find-the-Smallest-Divisor-Given-a-Threshold.cpp) |
 | 410 | Split Array Largest Sum | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/split-array-largest-sum/) | [Solution](./LeetCode/03-Binary-Search/410-Split-Array-Largest-Sum.cpp) |
+| 1552 | Magnetic Force Between Two Balls | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/magnetic-force-between-two-balls/) | [Solution](./LeetCode/03-Binary-Search/1552-Magnetic-Force-Between-Two-Balls.cpp) |
 
 ---
 
