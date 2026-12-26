@@ -236,6 +236,7 @@ Use the sorted order of the input to repeatedly eliminate half of the search spa
 | 410 | Split Array Largest Sum | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/split-array-largest-sum/) | [Solution](./LeetCode/03-Binary-Search/410-Split-Array-Largest-Sum.cpp) |
 | 1552 | Magnetic Force Between Two Balls | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/magnetic-force-between-two-balls/) | [Solution](./LeetCode/03-Binary-Search/1552-Magnetic-Force-Between-Two-Balls.cpp) |
 | 74 | Search a 2D Matrix | Binary Search — 2D Matrix Flattening | [LeetCode](https://leetcode.com/problems/search-a-2d-matrix/) | [Solution](./LeetCode/03-Binary-Search/74-Search-a-2D-Matrix.cpp) |
+| 240 | Search a 2D Matrix II | Binary Search / Staircase Search | [LeetCode](https://leetcode.com/problems/search-a-2d-matrix-ii/) | [Solution](./LeetCode/03-Binary-Search/240-Search-a-2D-Matrix-II.cpp) |
 
 ---
 
