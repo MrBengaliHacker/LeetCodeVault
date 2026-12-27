@@ -237,6 +237,7 @@ Use the sorted order of the input to repeatedly eliminate half of the search spa
 | 1552 | Magnetic Force Between Two Balls | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/magnetic-force-between-two-balls/) | [Solution](./LeetCode/03-Binary-Search/1552-Magnetic-Force-Between-Two-Balls.cpp) |
 | 74 | Search a 2D Matrix | Binary Search — 2D Matrix Flattening | [LeetCode](https://leetcode.com/problems/search-a-2d-matrix/) | [Solution](./LeetCode/03-Binary-Search/74-Search-a-2D-Matrix.cpp) |
 | 240 | Search a 2D Matrix II | Binary Search / Staircase Search | [LeetCode](https://leetcode.com/problems/search-a-2d-matrix-ii/) | [Solution](./LeetCode/03-Binary-Search/240-Search-a-2D-Matrix-II.cpp) |
+| 378 | Kth Smallest Element in a Sorted Matrix | Binary Search — Answer Space + Staircase Count | [LeetCode](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | [Solution](./LeetCode/03-Binary-Search/378-Kth-Smallest-Element-in-a-Sorted-Matrix.cpp) |
 
 ---
 
