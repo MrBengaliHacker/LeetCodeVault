@@ -3,7 +3,7 @@
 <div align="center">
 
 ![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Problems](https://img.shields.io/badge/Problems%20Solved-114-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
+![Problems](https://img.shields.io/badge/Problems%20Solved-115-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Active%20Prep-2EA44F?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Pattern Index](https://img.shields.io/badge/Index-PATTERNS.md-8A2BE2?style=for-the-badge&logo=markdown&logoColor=white)
 
@@ -33,9 +33,9 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 | **00. Basics** | [`00-Programming-Basics`](./LeetCode/00-Programming-Basics) | Completed | 5 | 5 |
 | **01. Arrays** | [`01-Arrays`](./LeetCode/01-Arrays) | Completed | 29 | 29 |
 | **02. Strings** | [`02-Strings`](./LeetCode/02-Strings) | Completed | 30 | 30 |
-| **03. Binary Search** | [`03-Binary-Search`](./LeetCode/03-Binary-Search) | In Progress | 27 | 28 |
+| **03. Binary Search** | [`03-Binary-Search`](./LeetCode/03-Binary-Search) | In Progress | 28 | 28 |
 | **04. Linked Lists** | [`04-Linked-Lists`](./LeetCode/04-Linked-Lists) | Completed | 23 | 23 |
-| **Total** | — | **Active** | **114** | **115** |
+| **Total** | — | **Active** | **115** | **115** |
 
 ---
 
@@ -134,7 +134,7 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 
 ### 03 - Binary Search
 
-📁 **Directory:** [`./LeetCode/03-Binary-Search`](./LeetCode/03-Binary-Search) — **27/28** 🚧 In Progress
+📁 **Directory:** [`./LeetCode/03-Binary-Search`](./LeetCode/03-Binary-Search) — **28/28** ✅ Complete
 
 | # | Problem | Difficulty | Primary Technique |
 |---|---|---|---|
@@ -165,6 +165,7 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 | 74 | [Search a 2D Matrix](./LeetCode/03-Binary-Search/74-Search-a-2D-Matrix.cpp) | Medium | Binary Search — 2D Matrix Flattening |
 | 240 | [Search a 2D Matrix II](./LeetCode/03-Binary-Search/240-Search-a-2D-Matrix-II.cpp) | Medium | Binary Search / Staircase Search |
 | 378 | [Kth Smallest Element in a Sorted Matrix](./LeetCode/03-Binary-Search/378-Kth-Smallest-Element-in-a-Sorted-Matrix.cpp) | Medium | Binary Search — Answer Space + Staircase Count |
+| 4 | [Median of Two Sorted Arrays](./LeetCode/03-Binary-Search/4-Median-of-Two-Sorted-Arrays.cpp) | Hard | Binary Search — Partition |
 
 ---
 
@@ -261,7 +262,7 @@ Phase 1: Linear Data Structures & Searching (Current)
 ├── 00 - Programming Basics     [5/5]   ✅ Complete
 ├── 01 - Arrays                 [29/29] ✅ Complete
 ├── 02 - Strings                [30/30] ✅ Complete
-├── 03 - Binary Search          [27/28]  🚧 In Progress
+├── 03 - Binary Search          [28/28] ✅ Complete
 ├── 04 - Linked Lists           [23/23] ✅ Complete
 ├── 05 - Stacks & Monotonic Stacks
 └── 06 - Queues & Deques
