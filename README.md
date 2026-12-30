@@ -33,15 +33,18 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 | **00. Basics** | [`00-Programming-Basics`](./LeetCode/00-Programming-Basics) | Completed | 5 | 5 |
 | **01. Arrays** | [`01-Arrays`](./LeetCode/01-Arrays) | Completed | 29 | 29 |
 | **02. Strings** | [`02-Strings`](./LeetCode/02-Strings) | Completed | 30 | 30 |
-| **03. Binary Search** | [`03-Binary-Search`](./LeetCode/03-Binary-Search) | In Progress | 28 | 28 |
+| **03. Binary Search** | [`03-Binary-Search`](./LeetCode/03-Binary-Search) | Completed | 28 | 28 |
 | **04. Linked Lists** | [`04-Linked-Lists`](./LeetCode/04-Linked-Lists) | Completed | 23 | 23 |
-| **Total** | — | **Active** | **115** | **115** |
+| **05. Stacks & Queues** | [`05-Stacks-and-Queues`](./LeetCode/05-Stacks-and-Queues) | In Progress | 0 | 21 |
+| **Total** | — | **Active** | **115** | **136** |
 
 ---
 
 ## Topic Index
 
 ### 00 - Programming Basics
+
+First problems solved just to get comfortable with the platform and build the habit.
 
 📁 **Directory:** [`./LeetCode/00-Programming-Basics`](./LeetCode/00-Programming-Basics) • **5/5** ✅ Complete
 
@@ -57,7 +60,7 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 
 ### 01 - Arrays
 
-📁 **Directory:** [`./LeetCode/01-Arrays`](./LeetCode/01-Arrays) • **29/29** ✅ Complete
+📁 **Directory:** [`./LeetCode/01-Arrays`](./LeetCode/01-Arrays) — **29/29** ✅ Complete
 
 | # | Problem | Difficulty | Primary Technique |
 |---|---|---|---|
@@ -138,7 +141,7 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 
 | # | Problem | Difficulty | Primary Technique |
 |---|---|---|---|
-| 704 | [Binary Search](./LeetCode/01-Arrays/704-Binary-Search.cpp) | Easy | Binary Search |
+| 704 | [Binary Search](./LeetCode/03-Binary-Search/704-Binary-Search.cpp) | Easy | Binary Search |
 | 35 | [Search Insert Position](./LeetCode/03-Binary-Search/35-Search-Insert-Position.cpp) | Easy | Binary Search — Lower Bound |
 | 278 | [First Bad Version](./LeetCode/03-Binary-Search/278-First-Bad-Version.cpp) | Easy | Binary Search — Boundary Convergence |
 | 69 | [Sqrt(x)](./LeetCode/03-Binary-Search/69-Sqrt-x.cpp) | Easy | Binary Search on Answer Space |
@@ -175,29 +178,38 @@ A structured collection of LeetCode solutions in modern C++, architected for eff
 
 | # | Problem | Difficulty | Primary Technique |
 |---|---|---|---|
-| 206 | [Reverse Linked List](./LeetCode/03-Linked-Lists/206-Reverse-Linked-List.cpp) | Easy | Iterative Linked List Reversal |
-| 876 | [Middle of the Linked List](./LeetCode/03-Linked-Lists/876-Middle-of-the-Linked-List.cpp) | Easy | Two Pointers — Fast & Slow |
-| 21 | [Merge Two Sorted Lists](./LeetCode/03-Linked-Lists/21-Merge-Two-Sorted-Lists.cpp) | Easy | Recursive Merging / Two Pointers + Dummy Node |
-| 203 | [Remove Linked List Elements](./LeetCode/03-Linked-Lists/203-Remove-Linked-List-Elements.cpp) | Easy | Dummy Node + In-Place Removal |
-| 82 | [Remove Duplicates from Sorted List II](./LeetCode/03-Linked-Lists/82-Remove-Duplicates-from-Sorted-List-II.cpp) | Medium | Dummy Node + Two Pointers |
-| 141 | [Linked List Cycle](./LeetCode/03-Linked-Lists/141-Linked-List-Cycle.cpp) | Easy | Fast & Slow Pointers |
-| 142 | [Linked List Cycle II](./LeetCode/03-Linked-Lists/142-Linked-List-Cycle-II.cpp) | Medium | Two Pointers — Fast & Slow |
-| 19 | [Remove Nth Node From End of List](./LeetCode/03-Linked-Lists/19-Remove-Nth-Node-From-End-of-List.cpp) | Medium | Two Pointers — Fast & Slow (Fixed Gap) |
-| 160 | [Intersection of Two Linked Lists](./LeetCode/03-Linked-Lists/160-Intersection-of-Two-Linked-Lists.cpp) | Easy | Two Pointers (Head Switching)|
-| 328 | [Odd Even Linked List](./LeetCode/03-Linked-Lists/328-Odd-Even-Linked-List.cpp) | Medium | Two Pointers (In-Place Reordering) |
-| 234 | [Palindrome Linked List](./LeetCode/03-Linked-Lists/234-Palindrome-Linked-List.cpp) | Easy | Fast & Slow Pointers + In-Place Reversal |
-| 143 | [Reorder List](./LeetCode/03-Linked-Lists/143-Reorder-List.cpp) | Medium | Fast & Slow Pointers + In-Place Reversal + Alternating Merge |
-| 61 | [Rotate List](./LeetCode/03-Linked-Lists/61-Rotate-List.cpp) | Medium | Circular Linked List + Pointer Manipulation |
-| 24 | [Swap Nodes in Pairs](./LeetCode/03-Linked-Lists/24-Swap-Nodes-in-Pairs.cpp) | Medium | Three Pointers — Pairwise Swapping + Pointer Reconnection |
-| 92 | [Reverse Linked List II](./LeetCode/03-Linked-Lists/92-Reverse-Linked-List-II.cpp) | Medium | In-Place Sublist Reversal — Head Insertion |
-| 2 | [Add Two Numbers](./LeetCode/03-Linked-Lists/2-Add-Two-Numbers.cpp) | Medium | Dummy Node + Two-List Traversal + Carry Propagation |
-| 445 | [Add Two Numbers II](./LeetCode/03-Linked-Lists/445-Add-Two-Numbers-II.cpp) | Medium | Linked List Reversal + Dummy Node / Two Stacks |
-| 138 | [Copy List with Random Pointer](./LeetCode/03-Linked-Lists/138-Copy-List-with-Random-Pointer.cpp) | Medium | Node Interweaving / Hash Map |
-| 430 | [Flatten a Multilevel Doubly Linked List](./LeetCode/03-Linked-Lists/430-Flatten-a-Multilevel-Doubly-Linked-List.cpp) | Medium | Doubly Linked List Splicing + Pointer Rewiring / Recursive DFS |
-| 146 | [LRU Cache](./LeetCode/03-Linked-Lists/146-LRU-Cache.cpp) | Medium | Hash Map + Doubly Linked List + List Splicing |
-| 148 | [Sort List](./LeetCode/03-Linked-Lists/148-Sort-List.cpp) | Medium | Bottom-Up Merge Sort + In-Place Linked List Merging |
-| 25 | [Reverse Nodes in k-Group](./LeetCode/03-Linked-Lists/25-Reverse-Nodes-in-k-Group.cpp) | Hard | Dummy Node + In-Place Group Reversal / Recursion Group Reversal |
-| 23 | [Merge k Sorted Lists](./LeetCode/03-Linked-Lists/23-Merge-k-Sorted-Lists.cpp) | Hard | Divide and Conquer + Pairwise Sorted List Merging / Min-Heap |
+| 206 | [Reverse Linked List](./LeetCode/04-Linked-Lists/206-Reverse-Linked-List.cpp) | Easy | Iterative Linked List Reversal |
+| 876 | [Middle of the Linked List](./LeetCode/04-Linked-Lists/876-Middle-of-the-Linked-List.cpp) | Easy | Two Pointers — Fast & Slow |
+| 21 | [Merge Two Sorted Lists](./LeetCode/04-Linked-Lists/21-Merge-Two-Sorted-Lists.cpp) | Easy | Recursive Merging / Two Pointers + Dummy Node |
+| 203 | [Remove Linked List Elements](./LeetCode/04-Linked-Lists/203-Remove-Linked-List-Elements.cpp) | Easy | Dummy Node + In-Place Removal |
+| 82 | [Remove Duplicates from Sorted List II](./LeetCode/04-Linked-Lists/82-Remove-Duplicates-from-Sorted-List-II.cpp) | Medium | Dummy Node + Two Pointers |
+| 141 | [Linked List Cycle](./LeetCode/04-Linked-Lists/141-Linked-List-Cycle.cpp) | Easy | Fast & Slow Pointers |
+| 142 | [Linked List Cycle II](./LeetCode/04-Linked-Lists/142-Linked-List-Cycle-II.cpp) | Medium | Two Pointers — Fast & Slow |
+| 19 | [Remove Nth Node From End of List](./LeetCode/04-Linked-Lists/19-Remove-Nth-Node-From-End-of-List.cpp) | Medium | Two Pointers — Fast & Slow (Fixed Gap) |
+| 160 | [Intersection of Two Linked Lists](./LeetCode/04-Linked-Lists/160-Intersection-of-Two-Linked-Lists.cpp) | Easy | Two Pointers (Head Switching) |
+| 328 | [Odd Even Linked List](./LeetCode/04-Linked-Lists/328-Odd-Even-Linked-List.cpp) | Medium | Two Pointers (In-Place Reordering) |
+| 234 | [Palindrome Linked List](./LeetCode/04-Linked-Lists/234-Palindrome-Linked-List.cpp) | Easy | Fast & Slow Pointers + In-Place Reversal |
+| 143 | [Reorder List](./LeetCode/04-Linked-Lists/143-Reorder-List.cpp) | Medium | Fast & Slow Pointers + In-Place Reversal + Alternating Merge |
+| 61 | [Rotate List](./LeetCode/04-Linked-Lists/61-Rotate-List.cpp) | Medium | Circular Linked List + Pointer Manipulation |
+| 24 | [Swap Nodes in Pairs](./LeetCode/04-Linked-Lists/24-Swap-Nodes-in-Pairs.cpp) | Medium | Three Pointers — Pairwise Swapping + Pointer Reconnection |
+| 92 | [Reverse Linked List II](./LeetCode/04-Linked-Lists/92-Reverse-Linked-List-II.cpp) | Medium | In-Place Sublist Reversal — Head Insertion |
+| 2 | [Add Two Numbers](./LeetCode/04-Linked-Lists/2-Add-Two-Numbers.cpp) | Medium | Dummy Node + Two-List Traversal + Carry Propagation |
+| 445 | [Add Two Numbers II](./LeetCode/04-Linked-Lists/445-Add-Two-Numbers-II.cpp) | Medium | Linked List Reversal + Dummy Node / Two Stacks |
+| 138 | [Copy List with Random Pointer](./LeetCode/04-Linked-Lists/138-Copy-List-with-Random-Pointer.cpp) | Medium | Node Interweaving / Hash Map |
+| 430 | [Flatten a Multilevel Doubly Linked List](./LeetCode/04-Linked-Lists/430-Flatten-a-Multilevel-Doubly-Linked-List.cpp) | Medium | Doubly Linked List Splicing + Pointer Rewiring / Recursive DFS |
+| 146 | [LRU Cache](./LeetCode/04-Linked-Lists/146-LRU-Cache.cpp) | Medium | Hash Map + Doubly Linked List + List Splicing |
+| 148 | [Sort List](./LeetCode/04-Linked-Lists/148-Sort-List.cpp) | Medium | Bottom-Up Merge Sort + In-Place Linked List Merging |
+| 25 | [Reverse Nodes in k-Group](./LeetCode/04-Linked-Lists/25-Reverse-Nodes-in-k-Group.cpp) | Hard | Dummy Node + In-Place Group Reversal / Recursion Group Reversal |
+| 23 | [Merge k Sorted Lists](./LeetCode/04-Linked-Lists/23-Merge-k-Sorted-Lists.cpp) | Hard | Divide and Conquer + Pairwise Sorted List Merging / Min-Heap |
+
+---
+
+### 05 - Stacks & Queues
+
+📁 **Directory:** [`./LeetCode/05-Stacks-and-Queues`](./LeetCode/05-Stacks-and-Queues) — **0/21** 🚧 In Progress
+
+| # | Problem | Difficulty | Primary Technique |
+|---|---|---|---|
 
 ---
 

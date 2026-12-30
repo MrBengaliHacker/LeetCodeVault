@@ -32,6 +32,10 @@ to study, recognize, and revise recurring algorithmic patterns.
   - [In-Place String Manipulation](#in-place-string-manipulation)
 - [6. Kadane's Algorithm & Running State](#6-kadanes-algorithm--running-state)
 - [7. Binary Search](#7-binary-search)
+  - [Classic Search & Boundaries](#classic-search--boundaries)
+  - [Rotated Arrays, Peaks & Index Parity](#rotated-arrays-peaks--index-parity)
+  - [Answer Space & Partitioning](#answer-space--partitioning)
+  - [2D Matrix Search](#2d-matrix-search)
 - [8. Bit Manipulation & Basic Operations](#8-bit-manipulation--basic-operations)
 - [9. Intervals](#9-intervals)
 - [10. Linked List Reversal](#10-linked-list-reversal)
@@ -40,6 +44,11 @@ to study, recognize, and revise recurring algorithmic patterns.
 - [13. Array Traversal & Construction](#13-array-traversal--construction)
 - [14. Linked List Manipulation & Rewiring](#14-linked-list-manipulation--rewiring)
 - [15. Data Structure Design](#15-data-structure-design)
+- [16. Stacks & Queues](#16-stacks--queues)
+  - [Stack Basics & Design](#stack-basics--design)
+  - [Expression Evaluation & Simulation](#expression-evaluation--simulation)
+  - [Monotonic Stack](#monotonic-stack)
+  - [Queues & Monotonic Deque](#queues--monotonic-deque)
 
 ---
 
@@ -207,20 +216,25 @@ Maintain optimal local states (running maximum, candidates, or minimum values) i
 
 ## 7. Binary Search
 
-Use the sorted order of the input to repeatedly eliminate half of the search space.
+Use the sorted order or monotonic property of the input to repeatedly eliminate half of the search space.
+
+### Classic Search & Boundaries
 
 | # | Problem | Technique | LeetCode | Solution |
 |---|---|---|---|---|
 | 704 | Binary Search | Binary Search — Iterative | [LeetCode](https://leetcode.com/problems/binary-search/) | [Solution](./LeetCode/03-Binary-Search/704-Binary-Search.cpp) |
 | 35 | Search Insert Position | Binary Search — Lower Bound | [LeetCode](https://leetcode.com/problems/search-insert-position/) | [Solution](./LeetCode/03-Binary-Search/35-Search-Insert-Position.cpp) |
 | 278 | First Bad Version | Binary Search — Boundary Convergence | [LeetCode](https://leetcode.com/problems/first-bad-version/) | [Solution](./LeetCode/03-Binary-Search/278-First-Bad-Version.cpp) |
-| 69 | Sqrt(x) | Binary Search — Answer Space (Upper Bound) | [LeetCode](https://leetcode.com/problems/sqrtx/) | [Solution](./LeetCode/03-Binary-Search/69-Sqrt-x.cpp) |
-| 367 | Valid Perfect Square | Binary Search — Exact Match in Answer Space | [LeetCode](https://leetcode.com/problems/valid-perfect-square/) | [Solution](./LeetCode/03-Binary-Search/367-Valid-Perfect-Square.cpp) |
 | 374 | Guess Number Higher or Lower | Binary Search — API-Based Search | [LeetCode](https://leetcode.com/problems/guess-number-higher-or-lower/) | [Solution](./LeetCode/03-Binary-Search/374-Guess-Number-Higher-or-Lower.cpp) |
 | 744 | Find Smallest Letter Greater Than Target | Binary Search — Upper Bound with Wrap-Around | [LeetCode](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) | [Solution](./LeetCode/03-Binary-Search/744-Find-Smallest-Letter-Greater-Than-Target.cpp) |
 | 34 | Find First and Last Position of Element in Sorted Array | Binary Search — Lower & Upper Bound | [LeetCode](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | [Solution](./LeetCode/03-Binary-Search/34-Find-First-and-Last-Position-of-Element-in-Sorted-Array.cpp) |
 | 1539 | Kth Missing Positive Number | Binary Search — Lower Bound | [LeetCode](https://leetcode.com/problems/kth-missing-positive-number/) | [Solution](./LeetCode/03-Binary-Search/1539-Kth-Missing-Positive-Number.cpp) |
 | 658 | Find K Closest Elements | Binary Search — Window Boundary | [LeetCode](https://leetcode.com/problems/find-k-closest-elements/) | [Solution](./LeetCode/03-Binary-Search/658-Find-K-Closest-Elements.cpp) |
+
+### Rotated Arrays, Peaks & Index Parity
+
+| # | Problem | Technique | LeetCode | Solution |
+|---|---|---|---|---|
 | 153 | Find Minimum in Rotated Sorted Array | Binary Search — Rotated Sorted Array | [LeetCode](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | [Solution](./LeetCode/03-Binary-Search/153-Find-Minimum-in-Rotated-Sorted-Array.cpp) |
 | 154 | Find Minimum in Rotated Sorted Array II | Binary Search — Rotated Sorted Array (Duplicates) | [LeetCode](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/) | [Solution](./LeetCode/03-Binary-Search/154-Find-Minimum-in-Rotated-Sorted-Array-II.cpp) |
 | 33 | Search in Rotated Sorted Array | Binary Search — Rotated Sorted Array | [LeetCode](https://leetcode.com/problems/search-in-rotated-sorted-array/) | [Solution](./LeetCode/03-Binary-Search/33-Search-in-Rotated-Sorted-Array.cpp) |
@@ -229,16 +243,28 @@ Use the sorted order of the input to repeatedly eliminate half of the search spa
 | 852 | Peak Index in a Mountain Array | Binary Search — Peak Finding | [LeetCode](https://leetcode.com/problems/peak-index-in-a-mountain-array/) | [Solution](./LeetCode/03-Binary-Search/852-Peak-Index-in-a-Mountain-Array.cpp) |
 | 162 | Find Peak Element | Binary Search — Peak Finding | [LeetCode](https://leetcode.com/problems/find-peak-element/) | [Solution](./LeetCode/03-Binary-Search/162-Find-Peak-Element.cpp) |
 | 1095 | Find in Mountain Array | Binary Search — Peak Finding + Order-Agnostic BS | [LeetCode](https://leetcode.com/problems/find-in-mountain-array/) | [Solution](./LeetCode/03-Binary-Search/1095-Find-in-Mountain-Array.cpp) |
+
+### Answer Space & Partitioning
+
+| # | Problem | Technique | LeetCode | Solution |
+|---|---|---|---|---|
+| 69 | Sqrt(x) | Binary Search — Answer Space (Upper Bound) | [LeetCode](https://leetcode.com/problems/sqrtx/) | [Solution](./LeetCode/03-Binary-Search/69-Sqrt-x.cpp) |
+| 367 | Valid Perfect Square | Binary Search — Exact Match in Answer Space | [LeetCode](https://leetcode.com/problems/valid-perfect-square/) | [Solution](./LeetCode/03-Binary-Search/367-Valid-Perfect-Square.cpp) |
 | 875 | Koko Eating Bananas | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/koko-eating-bananas/) | [Solution](./LeetCode/03-Binary-Search/875-Koko-Eating-Bananas.cpp) |
 | 1011 | Capacity To Ship Packages Within D Days | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | [Solution](./LeetCode/03-Binary-Search/1011-Capacity-To-Ship-Packages-Within-D-Days.cpp) |
 | 1482 | Minimum Number of Days to Make m Bouquets | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/) | [Solution](./LeetCode/03-Binary-Search/1482-Minimum-Number-of-Days-to-Make-m-Bouquets.cpp) |
 | 1283 | Find the Smallest Divisor Given a Threshold | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/) | [Solution](./LeetCode/03-Binary-Search/1283-Find-the-Smallest-Divisor-Given-a-Threshold.cpp) |
 | 410 | Split Array Largest Sum | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/split-array-largest-sum/) | [Solution](./LeetCode/03-Binary-Search/410-Split-Array-Largest-Sum.cpp) |
 | 1552 | Magnetic Force Between Two Balls | Binary Search — Answer Space | [LeetCode](https://leetcode.com/problems/magnetic-force-between-two-balls/) | [Solution](./LeetCode/03-Binary-Search/1552-Magnetic-Force-Between-Two-Balls.cpp) |
+| 4 | Median of Two Sorted Arrays | Binary Search — Partition | [LeetCode](https://leetcode.com/problems/median-of-two-sorted-arrays/) | [Solution](./LeetCode/03-Binary-Search/4-Median-of-Two-Sorted-Arrays.cpp) |
+
+### 2D Matrix Search
+
+| # | Problem | Technique | LeetCode | Solution |
+|---|---|---|---|---|
 | 74 | Search a 2D Matrix | Binary Search — 2D Matrix Flattening | [LeetCode](https://leetcode.com/problems/search-a-2d-matrix/) | [Solution](./LeetCode/03-Binary-Search/74-Search-a-2D-Matrix.cpp) |
 | 240 | Search a 2D Matrix II | Binary Search / Staircase Search | [LeetCode](https://leetcode.com/problems/search-a-2d-matrix-ii/) | [Solution](./LeetCode/03-Binary-Search/240-Search-a-2D-Matrix-II.cpp) |
 | 378 | Kth Smallest Element in a Sorted Matrix | Binary Search — Answer Space + Staircase Count | [LeetCode](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) | [Solution](./LeetCode/03-Binary-Search/378-Kth-Smallest-Element-in-a-Sorted-Matrix.cpp) |
-| 4 | Median of Two Sorted Arrays | Binary Search — Partition | [LeetCode](https://leetcode.com/problems/median-of-two-sorted-arrays/) | [Solution](./LeetCode/03-Binary-Search/4-Median-of-Two-Sorted-Arrays.cpp) |
 
 ---
 
@@ -347,5 +373,31 @@ Custom data structures that combine multiple data structures to achieve efficien
 | # | Problem | Technique | LeetCode | Solution |
 |---|---|---|---|---|
 | 146 | LRU Cache | Hash Map + Doubly Linked List + List Splicing | [LeetCode](https://leetcode.com/problems/lru-cache/) | [Solution](./LeetCode/04-Linked-Lists/146-LRU-Cache.cpp) |
+
+---
+
+## 16. Stacks & Queues
+
+Use LIFO (stack) or FIFO (queue) ordering to track pending state, match nested structures, and maintain monotonic boundaries.
+
+### Stack Basics & Design
+
+| # | Problem | Technique | LeetCode | Solution |
+|---|---|---|---|---|
+
+### Expression Evaluation & Simulation
+
+| # | Problem | Technique | LeetCode | Solution |
+|---|---|---|---|---|
+
+### Monotonic Stack
+
+| # | Problem | Technique | LeetCode | Solution |
+|---|---|---|---|---|
+
+### Queues & Monotonic Deque
+
+| # | Problem | Technique | LeetCode | Solution |
+|---|---|---|---|---|
 
 ---
